@@ -1,1 +1,1 @@
-[Week 1](Week-1.md)
+[Week 1](Week-1)
